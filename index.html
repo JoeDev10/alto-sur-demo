@@ -67,7 +67,7 @@ body.tourOn nav{opacity:0;pointer-events:none}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:760px){.hsearch{grid-template-columns:repeat(2,minmax(0,1fr))}.hsearch label{border-right:0}.hsearch .btn{grid-column:1/-1}.cue{display:none}.hero h1{max-width:12ch}}
 /* recorrido 3D */
-#tourWrap{position:relative;height:100svh;min-height:600px}
+#tourWrap{position:relative;height:calc(100svh - 72px);min-height:540px}
 #tour{position:absolute;inset:0;padding:0;background:#1e2a3a;color:#fff;overflow:hidden}
 #tour.full{position:fixed;inset:0;z-index:60}
 #stage{position:absolute;inset:0;touch-action:pan-y}
@@ -236,7 +236,7 @@ footer .demo{margin-top:30px;padding-top:18px;border-top:1px solid #23282d;color
 .fab svg{width:32px;height:32px}
 body.tourOn .fab{display:none}
 body.inTour .fab{opacity:0;pointer-events:none}
-@media(max-width:640px){.heroTxt p,.heroTxt .tag{display:none}.heroTxt .ctas{gap:8px}.heroTxt .ctas .btn{min-height:44px;padding:0 16px;font-size:15px}}
+@media(max-width:640px){.heroTxt p,.heroTxt .tag{display:none}.heroTxt{padding-bottom:max(24px,env(safe-area-inset-bottom))}.heroTxt .h1{font-size:34px}.heroTxt .ctas{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.heroTxt .ctas .btn{min-height:46px;padding:0 10px;font-size:15px;justify-content:center;width:100%}.heroTxt .ctas .btn:first-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
